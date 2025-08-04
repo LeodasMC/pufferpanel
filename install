@@ -1,7 +1,8 @@
 #!/bin/bash
-echo "Installing PufferPanel via official installer..."
+echo "Installing PufferPanel..."
 curl -s https://packagecloud.io/install/repositories/pufferpanel/pufferpanel/script.deb.sh | sudo bash
-sudo apt-get update
+sudo apt update
+sudo apt upgrade
 sudo apt-get install -y pufferpanel
-sudo systemctl enable --now pufferpanel
+sudo sudo pufferpanel run --workDir /etc/pufferpanel
 echo "PufferPanel installed! Now run: sudo pufferpanel user add"
