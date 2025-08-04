@@ -5,4 +5,5 @@ sudo apt update
 sudo apt upgrade
 sudo apt-get install -y pufferpanel
 sudo sudo pufferpanel run --workDir /etc/pufferpanel
-echo "PufferPanel installed! Now run: sudo pufferpanel user add"
+sudo pufferpanel user add
+echo " ENJOY YOUR PUFFERPANEL ..!!"
