@@ -9,12 +9,14 @@ cat << "EOF"
 |______\___|\___/     |_|\__,_|_|_|\_\___/
                                           
 EOF
-
 echo "Installing PufferPanel..."
 curl -s https://packagecloud.io/install/repositories/pufferpanel/pufferpanel/script.deb.sh | sudo bash
-sudo apt update
-sudo apt upgrade
-sudo apt-get install -y pufferpanel
-sudo pufferpanel user add
+sudo apt update -y
+sudo apt upgrade -y
+sudo apt install -y pufferpanel
 sudo pufferpanel run --workDir /etc/pufferpanel
-echo " ENJOY YOUR PUFFERPANEL ..!!"
+sudo pufferpanel user add
+echo " ENJOY YOUR PUFFERPANEL BY LEO TALKS ..!!"
+sudo systemctl enable --now pufferpanel
+
+
