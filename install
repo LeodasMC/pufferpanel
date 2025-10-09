@@ -1,5 +1,7 @@
 #!/bin/bash
 
+cat << "EOF"
+
 ============================================================================
            _                  _______    _ _        
           | |                |__   __|  | | |       
@@ -10,6 +12,7 @@
 
 ============================================================================
                                           
+EOF
 
 echo "Installing PufferPanel..."
 curl -s https://packagecloud.io/install/repositories/pufferpanel/pufferpanel/script.deb.sh | sudo bash
