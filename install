@@ -15,6 +15,6 @@ curl -s https://packagecloud.io/install/repositories/pufferpanel/pufferpanel/scr
 sudo apt update
 sudo apt upgrade
 sudo apt-get install -y pufferpanel
-sudo pufferpanel run --workDir /etc/pufferpanel
 sudo pufferpanel user add
+sudo pufferpanel run --workDir /etc/pufferpanel
 echo " ENJOY YOUR PUFFERPANEL ..!!"
