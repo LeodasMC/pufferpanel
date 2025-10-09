@@ -22,6 +22,5 @@ sudo apt install -y pufferpanel
 sudo pufferpanel user add
 sudo pufferpanel run --workDir /etc/pufferpanel
 echo " ENJOY YOUR PUFFERPANEL BY LEO TALKS ..!!"
-sudo systemctl enable --now pufferpanel
 
 
